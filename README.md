@@ -16,7 +16,7 @@
 
   <p align="center">
     🎓 <b>Integrated M.Tech (AI & ML)</b> @ Sanjivani University / SPPU (2024–2029)<br/>
-    🚀 <b>Founder of IP Verse</b> — <i>Engineering Goal-Driven Autonomous AI Operating Systems & Scalable Platforms</i><br/>
+   
     📍 Maharashtra, India &nbsp;|&nbsp; 🇯🇵 <b>日本語</b> <i>(Actively Learning Japanese)</i>
   </p>
 
