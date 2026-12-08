@@ -8,7 +8,7 @@ Building practical AI agent workflows, full-stack web applications, and edge ML 
 
 <p>
   <a href="https://pratik-pt1908.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/pratikpt1908/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/pratikpt1304" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:thoratpratik2323@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/pratik_pt1908" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
@@ -19,7 +19,7 @@ Building practical AI agent workflows, full-stack web applications, and edge ML 
 
 ## About Me
 
-- 🎓 Pursuing an **Integrated M.Tech in Artificial Intelligence & Machine Learning** at Sanjivani University (2024–2029).
+- 🎓 Pursuing an **Integrated M.Tech in Artificial Intelligence & Machine Learning** at Sanjivani University (2026–2031).
 - 💻 Focused on **AI/LLM applications**, **full-stack TypeScript & Python development**, **graph-based data systems**, and **embedded/edge ML**.
 - 🤝 Open to **software engineering**, **AI/ML internships**, and **hackathon collaborations**.
 
@@ -80,5 +80,5 @@ Building practical AI agent workflows, full-stack web applications, and edge ML 
 ---
 
 <div align="center">
-  <sub>Feel free to reach out via <a href="mailto:thoratpratik2323@gmail.com">email</a> or <a href="https://www.linkedin.com/in/pratikpt1908/">LinkedIn</a>.</sub>
+  <sub>Feel free to reach out via <a href="mailto:thoratpratik2323@gmail.com">email</a> or <a href="https://www.linkedin.com/in/pratikpt1304">LinkedIn</a>.</sub>
 </div>
