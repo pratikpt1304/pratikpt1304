@@ -36,6 +36,8 @@ Building practical AI agent workflows, full-stack web applications, and edge ML 
 | **[OmniResearch AI](https://github.com/pratikpt1304/omniresearch-ai)** | `Python`, `FastAPI` | Multi-agent research tool for recursive web exploration and evidence-backed report synthesis. | [Repo](https://github.com/pratikpt1304/omniresearch-ai) |
 | **[IP-VoxFlow](https://github.com/pratikpt1304/IP-VoxFlow)** | `TypeScript`, `React`, `Gemini Live API` | Interactive voice-calling simulator with custom client templates, call playback, and automated PDF audit cards. | [Repo](https://github.com/pratikpt1304/IP-VoxFlow) |
 | **[IP Codemaker Agent](https://github.com/pratikpt1304/IP-Codemaker-Agent-ip_agent_001)** | `Rust`, `Python`, `FastAPI`, `React` | Coding agent runtime featuring AST analysis, a tool-calling execution loop, and multi-LLM API routing. | [Repo](https://github.com/pratikpt1304/IP-Codemaker-Agent-ip_agent_001) |
+| **[IP-Vexa](https://github.com/pratikpt1304/IP-Vexa)** | `Electron`, `JavaScript`, `HTML` | Desktop AI workspace with multi-LLM switching, repository indexing, and terminal integration. | [Repo](https://github.com/pratikpt1304/IP-Vexa) |
+| **[Project Brain v2](https://github.com/pratikpt1304/Project-Brain-v2)** | `AST`, `Knowledge Graph` | Engineering runtime that gives AI assistants persistent architectural memory of a codebase across sessions. | [Repo](https://github.com/pratikpt1304/Project-Brain-v2) |
 
 ### Full-Stack Web & Platforms
 
@@ -46,6 +48,8 @@ Building practical AI agent workflows, full-stack web applications, and edge ML 
 | **[DOAP Intelligent Learning](https://github.com/pratikpt1304/doap-intelligent-learning)** | `JavaScript`, `React`, `Firebase` | Learning platform with a Gemini AI tutor, interactive coding workspace, and cloud sync. | [Live](https://doap-1908.web.app) · [Repo](https://github.com/pratikpt1304/doap-intelligent-learning) |
 | **[NESTRO Student Housing](https://github.com/pratikpt1304/nestro-student-housing)** | `JavaScript`, `React`, `Firebase` | Student housing discovery and roommate matching web application. | [Live](https://nestro.web.app) · [Repo](https://github.com/pratikpt1304/nestro-student-housing) |
 | **[Kharcha Control](https://github.com/pratikpt1304/kharcha-control)** | `JavaScript`, `Tesseract OCR`, `PWA` | Student pocket-money manager, bill splitter, and savings planner with receipt OCR and UPI QR support. | [Live](https://kharcha-control.web.app) · [Repo](https://github.com/pratikpt1304/kharcha-control) |
+| **[Event Pulse](https://github.com/pratikpt1304/Event-Pulse)** | `JavaScript` | Event management platform for discovering, organizing, and managing events. | [Live](https://event-pulse-beta.vercel.app) · [Repo](https://github.com/pratikpt1304/Event-Pulse) |
+| **[IP API Storage](https://github.com/pratikpt1304/ip-api-storage)** | `React 18`, `Vite`, `CSS` | Public REST API aggregator and directory with real-time search, category filtering, and auth telemetry. | [Live](https://ip-api-storage.netlify.app) · [Repo](https://github.com/pratikpt1304/ip-api-storage) |
 
 ### Security, Competitive Coding & Edge IoT
 
@@ -54,6 +58,8 @@ Building practical AI agent workflows, full-stack web applications, and edge ML 
 | **[DomainGuard](https://github.com/pratikpt1304/DomainGuard)** | `HTML`, `Web3` | Decentralized M-of-N multi-sig domain registry prototype with emergency freeze and time-lock protection (BLOCKHACK 2026). | [Repo](https://github.com/pratikpt1304/DomainGuard) |
 | **[LogicQ](https://github.com/pratikpt1304/LogicQ)** | `TypeScript` | Daily C programming challenge and competitive coding arena built with Bitwise Club. | [Repo](https://github.com/pratikpt1304/LogicQ) |
 | **[ESP32 Wireless AI Car](https://github.com/pratikpt1304/esp32-wireless-ai-car)** | `Python`, `C++`, `ESP32`, `Scikit-Learn` | 3D-printed modular robotic car with ESP32 wireless sensor streaming and a Decision Tree classifier for edge navigation. | [Repo](https://github.com/pratikpt1304/esp32-wireless-ai-car) |
+| **[Global Intel Dashboard](https://github.com/pratikpt1304/global-intel-dashboard)** | `JavaScript`, `React`, `Vite` | Interactive global intelligence, geopolitical events, and telemetry tracking dashboard. | [Repo](https://github.com/pratikpt1304/global-intel-dashboard) |
+| **[Chess Hub](https://github.com/pratikpt1304/chess-hub)** | `JavaScript`, `HTML5 Canvas`, `CSS` | Web-based chess platform with real-time move validation, board state rendering, and responsive gameplay. | [Repo](https://github.com/pratikpt1304/chess-hub) |
 
 ---
 
